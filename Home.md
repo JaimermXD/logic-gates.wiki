@@ -15,23 +15,41 @@ const { AndGate, and, not, NotGate } = require("@jaimermxd/logic-gates");
 
 // Basic gate usage
 
-let andGate = AndGate.create([true, false, true, false, false]);
+var andGate = AndGate.create([true, false, true, false, false]);
 console.log(andGate.input); // [ true, false, true, false, false ]
 console.log(andGate.output); // false
 
-let shortAndGate = and([true, true, true]);
+var shortAndGate = and([true, true, true]);
 console.log(shortAndGate); // true
 
-let shortNotGate = not([false, true, true, true, false, true]);
+var shortNotGate = not([false, true, true, true, false, true]);
 console.log(shortNotGate); // [ true, false, false, false, true, false ]
 
 // Truth tables
 
-let xorGate = XorGate.create([false, true]);
-console.log(xorGate.truthTable); // [ [ false, false, false ], [ false, true, true ], [ true, false, true ], [ true, true, false ] ]
+var xorGate = XorGate.create([false, true]);
+console.log(xorGate.truthTable);
 
-let xorTruthTable = XorGate.getTruthTable(2);
-console.log(xorTruthTable); // [ [ false, false, false ], [ false, true, true ], [ true, false, true ], [ true, true, false ] ]
+/*
+[
+  [ false, false, false ],
+  [ false, true, true ],
+  [ true, false, true ],
+  [ true, true, false ]
+]
+*/
+
+var xorTruthTable = XorGate.getTruthTable();
+console.log(xorTruthTable);
+
+/*
+[
+  [ false, false, false ],
+  [ false, true, true ],
+  [ true, false, true ],
+  [ true, true, false ]
+]
+*/
 ```
 
 ## Contributing
