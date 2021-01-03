@@ -18,7 +18,7 @@ new NorGate(input: Input): NorGate
 
 Name | Type | Default | Description |
 :------: | :------: | :------: | :------: |
-`input` | _Input_ | none | The gate's input. |
+`input` | [_Input_](https://github.com/JaimermXD/logic-gates/wiki/Input) | none | The gate's input. |
 
 #### Returns
 
@@ -29,21 +29,21 @@ _NorGate_ - The gate object.
 #### `input`
 
 The gate's input.  
-**Type:** _Input_
+**Type:** [_Input_](https://github.com/JaimermXD/logic-gates/wiki/Input)
 
 ___
 
 #### `output`
 
 The gate's output.  
-**Type:** _Output_
+**Type:** [_Output_](https://github.com/JaimermXD/logic-gates/wiki/Output)
 
 ___
 
 #### `truthTable`
 
 The gate's truth table.  
-**Type:** _TruthTable_
+**Type:** [_TruthTable_](https://github.com/JaimermXD/logic-gates/wiki/TruthTable)
 
 ### Methods
 
@@ -55,7 +55,7 @@ Create an instance of the gate.
 
 Name | Type | Default | Description |
 :------: | :------: | :------: | :------: |
-`input` | _Input_ | none | The gate's input. |
+`input` | [_Input_](https://github.com/JaimermXD/logic-gates/wiki/Input) | none | The gate's input. |
 
 **Returns**
 
@@ -75,7 +75,7 @@ Name | Type | Default | Description |
 
 **Returns**
 
-_TruthTable_ - The truth table.
+[_TruthTable_](https://github.com/JaimermXD/logic-gates/wiki/TruthTable) - The truth table.
 
 ### Example
 
